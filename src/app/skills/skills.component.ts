@@ -7,49 +7,71 @@ import { BackToTopComponent } from '../back-to-top/back-to-top.component';
   imports: [BackToTopComponent],
   template: `
    <section class="skills">
-      <h2>Software Skills</h2>
-      <h3>Advanced </h3>
-     <ul class="skills-info">
-     
-       <li>Python </li>
-       <li>Pandas </li>
-       <li>Numpy </li>
-       <li>Matplotlib </li>
-       <li>Seaborn </li>
-       <li>Scikit-learn </li>    
-       <li>JavaScript </li>
-       <li>HTML </li>
-       <li>CSS </li>
-       <li>React Js </li>
-       <li>Express Js </li>
-       <li>Node Js </li>
-       <li>MongoDB </li>
-       <li>SQL </li>
-       <li>Git </li>
-       <li>GitHub </li>
-       <li>Power BI </li>
-       <li>Figma </li>
-       <li>Gannt </li>
-       <li>Jira </li>
-        <li>Slack </li>
-       
-       
+      <h2>Technical Skills</h2>
+
+      <h3>Software Engineering</h3>
+      <ul class="skills-info">
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>React Native</li>
+        <li>Expo</li>
+        <li>Next.js</li>
+        <li>Go</li>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>REST APIs</li>
+        <li>Full-Stack Development</li>
+        <li>Mobile Application Development</li>
+        <li>Offline-First Systems</li>
+        <li>GPS & Background Location</li>
+        <li>Role-Based Access Control</li>
+        <li>QR-Based Workflows</li>
+        <li>Software Testing & Debugging</li>
       </ul>
-      <h3>Intermediate </h3>
-     <ul class="skills-info">
-       <li>Angular Js </li>
-       <li>Linux </li>
-       <li>Altium </li>
-       <li>Adobe Photoshop </li>
-       <li>Adobe Illustrator </li>
-       <li>Adobe XD </li>
-       <li>Adobe After Effects </li>
-       <li>Adobe Premiere Pro </li>
-       <li>Adobe Indesign </li>
-      
-       
+
+      <h3>Databases, Data & AI</h3>
+      <ul class="skills-info">
+        <li>PostgreSQL</li>
+        <li>SQLite</li>
+        <li>MySQL</li>
+        <li>MongoDB</li>
+        <li>Supabase</li>
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Pandas</li>
+        <li>NumPy</li>
+        <li>Matplotlib</li>
+        <li>Scikit-learn</li>
+        <li>Power BI</li>
+        <li>Data Analysis & Visualization</li>
+        <li>LLM Integration</li>
+        <li>Gemini API</li>
+        <li>Voice AI Integration</li>
       </ul>
-    
+
+      <h3>Engineering & Validation</h3>
+      <ul class="skills-info">
+        <li>Electrical & Electronics Engineering</li>
+        <li>Control Systems & Automation</li>
+        <li>Automotive Electronics</li>
+        <li>Software & Systems Validation</li>
+        <li>Diagnostics & Troubleshooting</li>
+        <li>Altium Designer</li>
+      </ul>
+
+      <h3>Tools & Platforms</h3>
+      <ul class="skills-info">
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>Postman</li>
+        <li>Linux</li>
+        <li>Jira</li>
+        <li>Figma</li>
+        <li>AWS Fundamentals</li>
+        <li>Kafka</li>
+      </ul>
+
       <app-back-to-top></app-back-to-top>
     </section>
   `,

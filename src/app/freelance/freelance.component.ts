@@ -8,14 +8,20 @@ import { BackToTopComponent } from '../back-to-top/back-to-top.component';
   imports: [BackToTopComponent],
   template: `
     <section class="freelance">
-      <h2>Freelance Business: brosfe</h2>
+      <h2>Brosfe — Software &amp; Operational Systems</h2>
       <p>
-        At brosfe, my freelance company, I offer a range of services including web design, app design,
-        office software solutions, and AI consultancy. My goal is to provide tailored, innovative solutions
-        to meet the unique needs of each client.
+        Brosfe is my independent software development practice, focused on building practical digital
+        systems for businesses. I work across mobile and web applications, backend services, data
+        management and system integrations, turning operational needs into reliable software that
+        supports day-to-day work.
       </p>
-      <p>You will find more portolio projects at the website.</p>
-      <p class="sub-note">Technologies used - React Js | Framer Motion | Express Js | MongoDB | Node Js | Figma</p>
+      <p>
+        Projects include business applications, field and logistics workflows, inventory and information
+        systems, and AI-enabled features where they provide clear value. Solutions are shaped around
+        each client's processes rather than a one-size-fits-all template.
+      </p>
+      <p>You can explore selected projects and more about Brosfe on the website.</p>
+      <p class="sub-note">Selected technologies - React Native | React | Next.js | TypeScript | Go | Node.js | PostgreSQL | SQLite | Supabase</p>
       <a href="https://www.brosfe.com" target="_blank" class="cta-button">Visit brosfe.com</a>
       <app-back-to-top></app-back-to-top>
     </section>

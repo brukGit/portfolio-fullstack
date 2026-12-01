@@ -20,7 +20,6 @@ import {SkillsComponent} from "./skills/skills.component";
         <a href="#intro">Intro</a>
         <a href="#dashboard">Dashboard</a>
         <a href="#freelance">Freelance</a>
-        <a href="#fullstack-game">Fullstack Game</a>
         <a href="#skills">Software Skills</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -29,14 +28,12 @@ import {SkillsComponent} from "./skills/skills.component";
       <app-intro id="intro"></app-intro>
       <app-dashboard id="dashboard"></app-dashboard>
       <app-freelance id="freelance"></app-freelance>
-      <app-fullstack-game id="fullstack-game"></app-fullstack-game>
       <app-skills id="skills"></app-skills>
       <app-contact id="contact"></app-contact>
      
       
     </main>
     <footer>
-    <p class="note">I built this single page portfolio using Angular Js and Sass.</p>
       <p>&copy; 2024 Biruke Abraha. All rights reserved.</p>
      
     </footer>

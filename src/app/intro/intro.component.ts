@@ -8,20 +8,20 @@ import { Component, HostListener } from '@angular/core';
   template: `
     <section class="intro" [class.column]="isSmallScreen">
       <div class="image-container"  [class.fullwidth]="isSmallScreen">
-      <img src="assets/images/portrait.png" alt="FirstName LastName" class="profile-image">
-      <p class="description" [class.halfwidth]="isSmallScreen">Software Developer | Electronics Engineer | Data Analayst</p>
+      <img src="assets/images/portrait.png" alt="Biruke Abraha" class="profile-image">
+      <p class="description" [class.halfwidth]="isSmallScreen">Software &amp; Data Engineer | Mobile, Web &amp; Backend Systems</p>
     
       </div>
       <div class="intro-statement-container" [class.fullwidth]="isSmallScreen">
       <p>
-        Hi, I'm an Electronic Engineer with an MSc degree and a strong experience and passion for software development.
-        With experience in fullstack web development, and a strong background in data analytics, data science and dashboard designs,
-        I bring a unique blend of multi-disciplinary skills and creativity to my work.
+        Hi, I'm Biruke Abraha, a software and data engineer with a background in electrical and electronics engineering and an MSc in Advanced Electronics Engineering.
+        I build practical software systems across mobile, web and backend layers, using technologies such as React Native, React/Next.js, Go and PostgreSQL.
+        My work has focused on operational applications that connect people, data and real-world workflows, including logistics, field operations and business systems.
       </p>
       <p>
-        My goal is to leverage my skills in many areas of data analysis and fullstack web development to create innovative
-        solutions that make a difference. I'm always eager to take on new challenges and continue learning in this
-        ever-evolving field of technology.
+        Earlier in my career, I worked in automotive electronics validation and testing. That experience shapes how I approach software: with attention to reliability,
+        traceability, edge cases and how systems behave in real operating conditions. I also work with data analysis, dashboards and AI-assisted features where they
+        help make complex operations more visible, efficient and dependable.
       </p>
       <p><i>Biruke Abraha</i></p>
       </div>
